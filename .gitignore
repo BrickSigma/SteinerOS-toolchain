@@ -1,4 +1,4 @@
 cross-src/
-cross-build/
+*-build/
 downloads/
 opt/
