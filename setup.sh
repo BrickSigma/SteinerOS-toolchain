@@ -64,11 +64,12 @@ build_target () {
 }
 
 setup_gnu_efi() {
-    mkdir -p $BASE_DIR/opt/cross
-    cd $BASE_DIR/opt/cross
+    mkdir -p "$BASE_DIR/opt/cross"
+    cd "$BASE_DIR/opt/cross"
     git clone https://github.com/ncroxon/gnu-efi.git
     cd gnu-efi
-    make
+    make ARCH=ia32
+    make ARCH=x86_64
 }
 
 show_help() {
